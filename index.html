@@ -327,6 +327,21 @@
     border-top: 1px solid rgba(255,255,255,.07);
   }
 
+  /* ── RETRO TABLE (SPOT 012) ── */
+  .retro-table { width: 100%; border-collapse: collapse; font-size: 10.5px; }
+  .retro-table th { background: var(--navy-light); color: var(--cyan); font-size: 9px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 6px 10px; border: 1px solid var(--blue-border); }
+  .retro-table td { border: 1px solid rgba(30,95,168,.4); padding: 7px 10px; vertical-align: top; color: var(--white); line-height: 1.4; }
+  .retro-table tr:nth-child(even) td { background: rgba(255,255,255,.02); }
+  .retro-table td:first-child { color: var(--cyan); font-weight: 700; text-align: center; white-space: nowrap; }
+  .retro-table td:nth-child(2) { color: var(--gray); font-size: 10px; }
+  .retro-table td:nth-child(3) { color: var(--cyan2); }
+  .quote-box {
+    background: rgba(0,212,232,.06); border-left: 3px solid var(--cyan);
+    padding: 14px 18px; font-size: 13px; font-style: italic; color: var(--white);
+    line-height: 1.6; border-radius: 0 8px 8px 0; margin-bottom: 6px;
+  }
+  .quote-box cite { display: block; font-size: 10px; color: var(--gray); font-style: normal; margin-top: 6px; letter-spacing: 1px; }
+
   /* matrix table (SPOT 010) */
   .matrix-table {
     width: 100%;
@@ -416,10 +431,20 @@
     font-size: 22px; cursor: pointer; line-height: 1;
   }
   .modal-close:hover { color: var(--white); }
+  .modal-header-row {
+    display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px;
+  }
   .modal-label {
     font-size: 10px; font-weight: 700; letter-spacing: 3px;
-    color: var(--cyan); text-transform: uppercase; margin-bottom: 14px;
+    color: var(--cyan); text-transform: uppercase;
   }
+  .copy-btn {
+    font-size: 11px; font-weight: 600; padding: 4px 12px; border-radius: 4px;
+    border: 1px solid var(--blue-border); background: var(--navy-light);
+    color: var(--gray); cursor: pointer; transition: all .2s;
+  }
+  .copy-btn:hover { background: var(--cyan); color: var(--navy); border-color: var(--cyan); }
+  .copy-btn.copied { background: #3ecf8e; color: var(--navy); border-color: #3ecf8e; }
   .ficha-box {
     border: 1px solid var(--blue-border);
     border-radius: 6px;
@@ -451,6 +476,7 @@
   <button class="nav-btn" onclick="show('s009')">009</button>
   <button class="nav-btn" onclick="show('s010')">010</button>
   <button class="nav-btn" onclick="show('s011')">011</button>
+  <button class="nav-btn" onclick="show('s012')">012 ★</button>
 </nav>
 
 <!-- ════════════════════════════════════════════
@@ -554,10 +580,11 @@
       </div>
     </div>
 
-    <div class="grid-card placeholder">
-      <div><span class="card-label">SPOT 012</span></div>
+    <div class="grid-card" onclick="show('s012')" style="border-color: var(--gold);">
+      <div><span class="card-label" style="background: linear-gradient(90deg, var(--gold), #e8a800)">SPOT 012 ★</span></div>
       <div class="card-body">
-        <div class="card-ph">Conteúdo pendente</div>
+        <div class="card-title">Um ano iluminando boas práticas</div>
+        <div class="card-sub">Edição especial de aniversário — Retrospectiva e novidades</div>
       </div>
     </div>
 
@@ -994,7 +1021,7 @@
     <div>
       <div class="spot-brand"><span>SPOT</span> 009</div>
       <div class="spot-number-title">
-        <div class="spot-edition">9ª Edição</div>
+        <div class="spot-edition">9ª Edição — Março 2026</div>
         <div class="spot-main-title">Recursos: um capítulo decisivo da história processual</div>
         <div class="spot-main-sub">Registro correto da fase recursal nos metadados — Análise do Tribunal</div>
       </div>
@@ -1529,11 +1556,219 @@
 </div>
 
 
+<!-- ════════════════════════════════════════════
+     SPOT 012
+     ════════════════════════════════════════════ -->
+<div id="s012" class="section">
+<div class="spot-page">
+  <div class="spot-topbar">
+    <div>
+      <div class="spot-brand"><span>SPOT</span> 012</div>
+      <div class="spot-number-title">
+        <div class="spot-edition">12ª Edição — Especial de Aniversário — Junho 2026</div>
+        <div class="spot-main-title">Um ano iluminando boas práticas no preenchimento dos metadados</div>
+        <div class="spot-main-sub">Retrospectiva das 11 edições e novidades do repositório SPOT SAGPRO</div>
+      </div>
+    </div>
+    <div style="text-align:right; padding-top:4px">
+      <div style="font-size:26px; color:var(--gold); font-weight:800; letter-spacing:2px">★ 1 ANO</div>
+      <div style="font-size:9px; letter-spacing:3px; color:var(--gray); text-transform:uppercase; margin-top:2px">SPOT SAGPRO</div>
+    </div>
+  </div>
+
+  <div class="spot-section-label">Retrospectiva — As 11 edições e suas ocorrências</div>
+
+  <div class="spot-content single-col" style="padding-bottom:4px">
+    <div>
+      <table class="retro-table">
+        <thead>
+          <tr>
+            <th style="width:28px">Ed.</th>
+            <th style="width:140px">Título / Data</th>
+            <th>Tema central</th>
+            <th>Problema de preenchimento</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Como uma pequena inconsistência impacta os painéis<br><span style="color:var(--cyan); font-size:9px">11/07/2025</span></td>
+            <td>Metadados de AC — Data da Decisão da SG</td>
+            <td>Campo não preenchido, data incompleta/incorreta ou data de outro evento</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Metadados de conduta. Mas de qual conduta?<br><span style="color:var(--cyan); font-size:9px">15/08/2025</span></td>
+            <td>Campo Conduta Geral e Coordenação da SG responsável</td>
+            <td>Campo em branco, conduta divergente dos documentos, indicação provisória nunca atualizada</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Contribuição Pecuniária em TCC: de qual Parte?<br><span style="color:var(--cyan); font-size:9px">19/09/2025</span></td>
+            <td>Valores de contribuição e vinculação às Partes em TCC</td>
+            <td>Falta de cadastro, omissão do valor, valores diferentes, adesões posteriores não registradas</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>O registro dos votos do Tribunal<br><span style="color:var(--cyan); font-size:9px">23/10/2025</span></td>
+            <td>Registro de votos em AC, Conduta, TCC, APAC e Consulta</td>
+            <td>Votos não registrados (80% dos TCC julgados em 2025 sem voto), Prolator não preenchido</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>Espelhos de preenchimento<br><span style="color:var(--cyan); font-size:9px">26/11/2025</span></td>
+            <td>Lançamento dos Espelhos de Metadados por tipo finalístico</td>
+            <td>Divergência entre unidades sobre responsabilidades de preenchimento</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>Painel Espelho<br><span style="color:var(--cyan); font-size:9px">22/12/2025</span></td>
+            <td>Lançamento do Painel Espelho (o quê, quem, quando e como preencher)</td>
+            <td>Ausência de padronização sobre quando e como preencher os metadados</td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>Quando o preenchimento exige análise<br><span style="color:var(--cyan); font-size:9px">21/01/2026</span></td>
+            <td>Preenchimento analítico vs. mecânico — fases e histórico processual</td>
+            <td>Registro apressado sem identificar a fase real do processo</td>
+          </tr>
+          <tr>
+            <td>8</td>
+            <td>Documento restrito em processo público<br><span style="color:var(--cyan); font-size:9px">23/02/2026</span></td>
+            <td>Nível de acesso e visibilidade externa dos processos</td>
+            <td>Documento restrito inserido em processo público sem avaliar o impacto na visibilidade</td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td>Recursos: capítulo decisivo da história processual<br><span style="color:var(--cyan); font-size:9px">18/03/2026</span></td>
+            <td>Fluxo de "Houve recurso?", julgamento e decisão final</td>
+            <td>Status desatualizado, recurso lançado antes do julgamento, decisão da SG não atualizada quando recorrida</td>
+          </tr>
+          <tr>
+            <td>10</td>
+            <td>O preenchimento dos metadados pelos Gabinetes<br><span style="color:var(--cyan); font-size:9px">29/04/2026</span></td>
+            <td>Guia de responsabilidades dos Gabinetes — Ofício Circular 126/2025</td>
+            <td>Lacunas em metadados de competência dos Gabinetes, divergência entre voto e dados no SEI</td>
+          </tr>
+          <tr>
+            <td>11</td>
+            <td>Adesão a Requerimentos de TCC<br><span style="color:var(--cyan); font-size:9px">01/06/2026</span></td>
+            <td>Registro coordenado de adesão a TCC em três níveis de metadados</td>
+            <td>Partes não aparecem como compromissárias, valores incompletos, TCCs subdimensionados</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="spot-section-label">Os fios que conectam as 11 edições</div>
+
+  <div class="spot-content three-col">
+
+    <!-- col 1: 5 temas -->
+    <div>
+      <div class="col-title">Padrões que se repetem</div>
+      <div class="flow-box cyan-border">
+        <span class="step-num">1</span>
+        <strong>Uma pequena inconsistência pode gerar uma grande distorção</strong><br>
+        <span style="font-size:11px; color:var(--gray)">Data errada, campo em branco ou valor omitido — o efeito sistêmico é sempre maior que o erro aparente (SPOTs 1, 3, 4, 11).</span>
+      </div>
+      <div class="flow-box">
+        <span class="step-num">2</span>
+        <strong>Metadados contam a história do processo</strong><br>
+        <span style="font-size:11px; color:var(--gray)">Cada campo é um capítulo. Apareceu explicitamente no SPOT 9 e no SPOT 7 — orienta praticamente todas as edições.</span>
+      </div>
+      <div class="flow-box">
+        <span class="step-num">3</span>
+        <strong>Preencher nem sempre é mecânico</strong><br>
+        <span style="font-size:11px; color:var(--gray)">Há preenchimentos que exigem leitura, análise e compreensão do histórico processual (SPOTs 7, 8, 9).</span>
+      </div>
+      <div class="flow-box">
+        <span class="step-num">4</span>
+        <strong>Quem preenche cada campo precisa estar definido</strong><br>
+        <span style="font-size:11px; color:var(--gray)">Espelhos, Painel Espelho e Guia dos Gabinetes consolidaram a tríade: o que, quem, quando (SPOTs 5, 6, 10).</span>
+      </div>
+      <div class="flow-box">
+        <span class="step-num">5</span>
+        <strong>Processos com mais de uma "ponta" pedem coordenação</strong><br>
+        <span style="font-size:11px; color:var(--gray)">Adesão a TCC, conduta relacionada, vínculos entre processos — a consistência exige esforço entre unidades (SPOTs 2, 11).</span>
+      </div>
+    </div>
+
+    <!-- col 2: O que isso revela -->
+    <div>
+      <div class="col-title">O que isso revela</div>
+      <div style="font-size:12px; color:var(--gray); margin-bottom:12px; line-height:1.5">
+        As ocorrências mais recorrentes ao longo do ano podem ser agrupadas em cinco categorias:
+      </div>
+      <div class="flow-box">
+        <span class="tag red">1</span> <strong>Campos não preenchidos ou incompletos</strong> — a falha mais simples e a mais recorrente em quase todas as edições
+      </div>
+      <div class="flow-box">
+        <span class="tag orange">2</span> <strong>Informação desatualizada ou provisória</strong> que nunca foi revisada — conduta geral, status de recurso, vínculos entre processos
+      </div>
+      <div class="flow-box">
+        <span class="tag orange">3</span> <strong>Preenchimento sem análise do contexto processual</strong> — registros automáticos em situações que exigiam leitura e compreensão
+      </div>
+      <div class="flow-box">
+        <span class="tag">4</span> <strong>Dúvidas sobre responsabilidade de preenchimento</strong> — motivo direto da criação dos Espelhos e do Painel Espelho
+      </div>
+      <div class="flow-box">
+        <span class="tag">5</span> <strong>Falta de coordenação entre processos relacionados</strong> — em TCC, adesões e vínculos com processos de conduta
+      </div>
+
+      <div class="quote-box" style="margin-top:14px">
+        "Preencher metadados é compreender o processo e narrar sua história de forma fidedigna, não apenas registrar informações."
+        <cite>— SPOT 7</cite>
+      </div>
+    </div>
+
+    <!-- col 3: Novidades + Ações -->
+    <div>
+      <div class="col-title">Novidades</div>
+      <div class="flow-box cyan-border">
+        <span class="step-num">REPOSITÓRIO ÚNICO</span>
+        Todas as edições reunidas em:<br>
+        <a href="https://cgp-sagpro.github.io/spot/" target="_blank" style="color:var(--cyan); font-size:11px; word-break:break-all">cgp-sagpro.github.io/spot</a>
+        <p style="font-size:11px; color:var(--gray); margin-top:4px">Cards organizados por edição — consulta rápida, sem precisar buscar e-mails ou publicações na intranet.</p>
+      </div>
+      <div class="flow-box" style="margin-top:4px">
+        <span class="step-num">FICHAS CATALOGRÁFICAS</span>
+        Todas as edições passaram a contar com ficha, elaborada pelo SIDOC. O SPOT pode agora ser citado formalmente em POPs, manuais e outras publicações do Cade.
+      </div>
+
+      <div class="col-title" style="margin-top:16px">Ações recomendadas</div>
+      <div class="flow-box">
+        <span class="step-num">01</span> Revisite os <strong>Espelhos e o Painel Espelho</strong> (SPOTs 5 e 6) para dúvidas de responsabilidade
+      </div>
+      <div class="flow-box">
+        <span class="step-num">02</span> Salve o <strong>repositório como favorito</strong> para consulta rápida
+      </div>
+      <div class="flow-box">
+        <span class="step-num">03</span> Ao elaborar POPs e manuais, <strong>cite as edições do SPOT</strong> pertinentes com a ficha catalográfica
+      </div>
+      <div class="flow-box">
+        <span class="step-num">04</span> Use esta <strong>retrospectiva no onboarding</strong> ao lado do Guia dos Gabinetes (SPOT 10)
+      </div>
+      <div class="flow-box cyan-border">
+        <span class="step-num">05</span> Dúvidas de preenchimento: <strong>sagpro.cgp@cade.gov.br</strong>
+      </div>
+    </div>
+
+  </div>
+  <div class="spot-footer">Obrigado por estar com a gente nesse primeiro ano. Que venham mais edições — e preenchimentos cada vez mais consistentes! &nbsp;|&nbsp; SPOT SAGPRO</div>
+</div>
+</div>
+
+
 <!-- ── MODAL ── -->
 <div class="modal-overlay" id="fichaModal" onclick="closeFicha(event)">
   <div class="modal-box">
     <button class="modal-close" onclick="closeFicha()">×</button>
-    <div class="modal-label">Ficha Catalográfica</div>
+    <div class="modal-header-row">
+      <div class="modal-label">Para citar</div>
+      <button class="copy-btn" id="copyFichaBtn" onclick="copyFicha()">📋 Copiar</button>
+    </div>
     <div class="ficha-box" id="fichaContent"></div>
     <div class="modal-elaborada" id="fichaElaborada"></div>
   </div>
@@ -1567,11 +1802,12 @@
     s008: 'spot8.pdf',
     s009: 'spot9.pdf',
     s010: 'spot10.pdf',
-    s011: 'spot11.pdf'
+    s011: 'spot11.pdf',
+    s012: 'spot12.pdf'
   };
 
   /* ── NAV ── */
-  const navMap = {repo:0,s001:1,s002:2,s003:3,s004:4,s005:5,s006:6,s007:7,s008:8,s009:9,s010:10,s011:11};
+  const navMap = {repo:0,s001:1,s002:2,s003:3,s004:4,s005:5,s006:6,s007:7,s008:8,s009:9,s010:10,s011:11,s012:12};
 
   function show(id) {
     document.querySelectorAll('.section').forEach(s => s.classList.remove('visible'));
@@ -1597,7 +1833,7 @@
     const hasFicha = !!fichas[id];
     const fichaBtn = document.createElement('button');
     fichaBtn.className = 'action-btn' + (hasFicha ? '' : ' disabled');
-    fichaBtn.innerHTML = '📋 Ficha catalográfica';
+    fichaBtn.innerHTML = '📋 Para citar';
     if (hasFicha) fichaBtn.onclick = () => openFicha(id);
     bar.appendChild(fichaBtn);
 
@@ -1629,6 +1865,18 @@
   }
 
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeFicha(); });
+
+  function copyFicha() {
+    const content = document.getElementById('fichaContent').innerText;
+    const elaborada = document.getElementById('fichaElaborada').textContent.trim();
+    const text = [content, elaborada].filter(Boolean).join('\n\n');
+    navigator.clipboard.writeText(text).then(() => {
+      const btn = document.getElementById('copyFichaBtn');
+      btn.textContent = '✓ Copiado!';
+      btn.classList.add('copied');
+      setTimeout(() => { btn.innerHTML = '📋 Copiar'; btn.classList.remove('copied'); }, 2000);
+    });
+  }
 </script>
 </body>
 </html>
