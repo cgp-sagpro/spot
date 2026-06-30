@@ -116,14 +116,6 @@
     border-color: var(--cyan);
     transform: translateY(-2px);
   }
-  .grid-card.placeholder {
-    opacity: .45;
-    cursor: default;
-  }
-  .grid-card.placeholder:hover {
-    border-color: var(--blue-border);
-    transform: none;
-  }
   .card-label {
     background: linear-gradient(90deg, var(--blue-bright), var(--cyan));
     color: var(--navy);
@@ -139,22 +131,17 @@
     padding: 10px 14px 16px;
   }
   .card-title {
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 700;
     color: var(--white);
     line-height: 1.35;
     margin-bottom: 4px;
   }
   .card-sub {
-    font-size: 11px;
+    font-size: 12px;
     color: var(--cyan2);
     font-style: italic;
     line-height: 1.3;
-  }
-  .card-ph {
-    font-size: 12px;
-    color: var(--gray);
-    font-style: italic;
   }
 
   .repo-footer {
@@ -188,7 +175,7 @@
   .spot-brand span { color: var(--cyan); }
   .spot-number-title { margin-top: 2px; }
   .spot-edition {
-    font-size: 10px;
+    font-size: 11px;
     font-weight: 700;
     letter-spacing: 3px;
     color: var(--gray);
@@ -209,7 +196,7 @@
   }
 
   .spot-section-label {
-    font-size: 10px;
+    font-size: 11px;
     font-weight: 700;
     letter-spacing: 4px;
     color: var(--gray);
@@ -231,7 +218,7 @@
   }
 
   .col-title {
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 800;
     letter-spacing: 2px;
     color: var(--cyan);
@@ -247,10 +234,10 @@
     border: 1px solid var(--blue-border);
     border-radius: 8px;
     padding: 12px 14px;
-    font-size: 12.5px;
+    font-size: 13.5px;
     color: var(--white);
     margin-bottom: 8px;
-    line-height: 1.45;
+    line-height: 1.5;
   }
   .flow-box.cyan-border { border-color: var(--cyan); }
   .flow-box strong { color: var(--cyan2); }
@@ -262,6 +249,26 @@
     display: block;
     margin-bottom: 2px;
   }
+
+  /* grouped items inside a single flow-box */
+  .in-box-list { list-style: none; padding: 0; margin: 0; }
+  .in-box-list li {
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+    line-height: 1.5;
+    font-size: 13.5px;
+  }
+  .in-box-list li:first-child { padding-top: 0; }
+  .in-box-list li:last-child { border-bottom: none; padding-bottom: 0; }
+  .in-box-list li p { margin-top: 3px; font-size: 11.5px; color: var(--gray); font-style: italic; }
+
+  .step-row {
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+    line-height: 1.5;
+  }
+  .step-row:first-child { padding-top: 0; }
+  .step-row:last-child { border-bottom: none; padding-bottom: 0; }
 
   .arrow {
     text-align: center;
@@ -288,11 +295,11 @@
 
   .bullet-list { list-style: none; padding: 0; }
   .bullet-list li {
-    font-size: 12.5px;
+    font-size: 13.5px;
     color: var(--white);
     padding: 5px 0 5px 16px;
     position: relative;
-    line-height: 1.4;
+    line-height: 1.45;
     border-bottom: 1px solid rgba(255,255,255,.06);
   }
   .bullet-list li:last-child { border-bottom: none; }
@@ -310,7 +317,7 @@
     border: 1px solid rgba(0,212,232,.3);
     border-radius: 8px;
     padding: 14px 16px;
-    font-size: 12px;
+    font-size: 13px;
     color: var(--white);
     line-height: 1.55;
     font-style: italic;
@@ -328,12 +335,12 @@
   }
 
   /* ── RETRO TABLE (SPOT 012) ── */
-  .retro-table { width: 100%; border-collapse: collapse; font-size: 10.5px; }
-  .retro-table th { background: var(--navy-light); color: var(--cyan); font-size: 9px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 6px 10px; border: 1px solid var(--blue-border); }
-  .retro-table td { border: 1px solid rgba(30,95,168,.4); padding: 7px 10px; vertical-align: top; color: var(--white); line-height: 1.4; }
+  .retro-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .retro-table th { background: var(--navy-light); color: var(--cyan); font-size: 10.5px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 7px 10px; border: 1px solid var(--blue-border); }
+  .retro-table td { border: 1px solid rgba(30,95,168,.4); padding: 8px 10px; vertical-align: top; color: var(--white); line-height: 1.4; }
   .retro-table tr:nth-child(even) td { background: rgba(255,255,255,.02); }
   .retro-table td:first-child { color: var(--cyan); font-weight: 700; text-align: center; white-space: nowrap; }
-  .retro-table td:nth-child(2) { color: var(--gray); font-size: 10px; }
+  .retro-table td:nth-child(2) { color: var(--gray); font-size: 11px; }
   .retro-table td:nth-child(3) { color: var(--cyan2); }
   .quote-box {
     background: rgba(0,212,232,.06); border-left: 3px solid var(--cyan);
@@ -346,7 +353,7 @@
   .matrix-table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 11.5px;
+    font-size: 12.5px;
   }
   .matrix-table th {
     background: var(--navy-light);
@@ -375,7 +382,7 @@
     font-size: 10px;
     letter-spacing: 1px;
   }
-  .matrix-table td ul { padding-left: 14px; font-size: 11px; color: var(--gray); }
+  .matrix-table td ul { padding-left: 14px; font-size: 12px; color: var(--gray); }
   .matrix-table td ul li { margin-bottom: 2px; }
   .star { color: var(--gray); text-align: center; }
 
@@ -387,7 +394,7 @@
     align-items: center;
   }
   .action-btn {
-    font-size: 11.5px;
+    font-size: 12.5px;
     font-weight: 600;
     padding: 7px 16px;
     border-radius: 6px;
@@ -623,31 +630,31 @@
       <div class="flow-box cyan-border">
         <span class="step-num">CAMPO</span>
         <strong>Data da Decisão da SG</strong><br>
-        <span style="color:var(--gray); font-size:11.5px">Preenchimento ausente, incompleto ou equivocado</span>
+        <span style="color:var(--gray); font-size:12px">Preenchimento ausente, incompleto ou equivocado</span>
       </div>
       <div class="col-title" style="margin-top:16px">Falhas mais comuns</div>
       <div class="flow-box">
-        <span class="tag red">✗</span> Campo não preenchido
-      </div>
-      <div class="flow-box">
-        <span class="tag red">✗</span> Data incompleta ou digitada incorretamente
-      </div>
-      <div class="flow-box">
-        <span class="tag red">✗</span> Data de outro evento usada no lugar da decisão da SG
+        <ul class="in-box-list">
+          <li><span class="tag red">✗</span> Campo não preenchido</li>
+          <li><span class="tag red">✗</span> Data incompleta ou digitada incorretamente</li>
+          <li><span class="tag red">✗</span> Data de outro evento usada no lugar da decisão da SG</li>
+        </ul>
       </div>
     </div>
 
     <!-- col 2: Impactos -->
     <div>
       <div class="col-title">O que isso causa</div>
-      <ul class="bullet-list">
-        <li>Processos <strong>não contabilizados</strong> no mês/ano correto</li>
-        <li>Exclusão de <strong>filtros e listas automáticas</strong></li>
-        <li>Distorção no <strong>tempo médio de tramitação</strong></li>
-        <li>Dados incorretos nos <strong>painéis de BI</strong> consultados diariamente</li>
-        <li>Distorções em <strong>boletins semanais</strong>, RIG, Anuário, SICs e respostas à mídia</li>
-      </ul>
-      <div class="example-box" style="margin-top:12px">
+      <div class="flow-box">
+        <ul class="bullet-list" style="margin:0">
+          <li>Processos <strong>não contabilizados</strong> no mês/ano correto</li>
+          <li>Exclusão de <strong>filtros e listas automáticas</strong></li>
+          <li>Distorção no <strong>tempo médio de tramitação</strong></li>
+          <li>Dados incorretos nos <strong>painéis de BI</strong> consultados diariamente</li>
+          <li>Distorções em <strong>boletins semanais</strong>, RIG, Anuário, SICs e respostas à mídia</li>
+        </ul>
+      </div>
+      <div class="example-box" style="margin-top:8px">
         <strong>Exemplo real:</strong> Um AC sumário teve a data registrada como "18/02/202", gerando tempo médio <strong>negativo</strong>. Quando o erro é apenas no dia ou mês, o impacto é sutil e dificilmente detectável.
       </div>
     </div>
@@ -656,24 +663,86 @@
     <div>
       <div class="col-title">Ações recomendadas</div>
       <div class="flow-box">
-        <span class="step-num">01</span>
-        <strong>Revisão própria</strong> como rotina, antes de concluir o processo
+        <div class="step-row"><span class="step-num">01</span> <strong>Revisão própria</strong> como rotina, antes de concluir o processo</div>
+        <div class="step-row"><span class="step-num">02</span> <strong>Revisão de pares</strong> com apoio de outro servidor da fração</div>
+        <div class="step-row"><span class="step-num">03</span> Use o <strong>ícone de calendário</strong> para preencher corretamente as datas</div>
+        <div class="step-row"><span class="step-num">04</span> Consulte o <strong>painel de conformidade</strong> dos metadados, se disponível</div>
+        <div class="step-row"><span class="step-num">05</span> Em caso de dúvida, consulte <strong>pares, chefia ou unidades responsáveis</strong></div>
       </div>
-      <div class="flow-box">
-        <span class="step-num">02</span>
-        <strong>Revisão de pares</strong> com apoio de outro servidor da fração
+    </div>
+
+  </div>
+  <div class="spot-footer">As demais edições do SPOT estão disponíveis neste portal &nbsp;|&nbsp; SPOT SAGPRO</div>
+</div>
+</div>
+
+
+<!-- ════════════════════════════════════════════
+     SPOT 002
+     ════════════════════════════════════════════ -->
+<div id="s002" class="section">
+<div class="spot-page">
+  <div class="spot-topbar">
+    <div>
+      <div class="spot-brand"><span>SPOT</span> 002</div>
+      <div class="spot-number-title">
+        <div class="spot-edition">2ª Edição — Agosto 2025</div>
+        <div class="spot-main-title">Metadados de Conduta. Mas qual Conduta?</div>
+        <div class="spot-main-sub">Campo Conduta Geral e Coordenação da SG responsável — PP / IA / PA</div>
       </div>
-      <div class="flow-box">
-        <span class="step-num">03</span>
-        Use o <strong>ícone de calendário</strong> para preencher corretamente as datas
+    </div>
+  </div>
+
+  <div class="spot-section-label">Metadados de Conduta (PP / IA / PA) — Características do Processo</div>
+
+  <div class="spot-content three-col">
+
+    <!-- col 1: O campo -->
+    <div>
+      <div class="col-title">O campo Conduta Geral</div>
+      <div class="flow-box cyan-border">
+        <span class="step-num">TIPOS DISPONÍVEIS</span>
+        <strong>Cartel</strong> &nbsp;·&nbsp; <strong>Influência de Conduta Uniforme</strong> &nbsp;·&nbsp; <strong>Unilateral</strong>
       </div>
+      <div class="col-title" style="margin-top:14px">Falhas mais comuns</div>
       <div class="flow-box">
-        <span class="step-num">04</span>
-        Consulte o <strong>painel de conformidade</strong> dos metadados, se disponível
+        <ul class="in-box-list">
+          <li>
+            <span class="tag red">✗</span> <strong>Nenhuma Conduta Geral assinalada</strong>
+            <p>Em alguns casos, a conduta não é identificada na triagem. É fundamental acompanhar o processo para preencher tão logo ela seja indicada nas Notas Técnicas, Pareceres ou outros documentos.</p>
+          </li>
+          <li><span class="tag red">✗</span> Conduta Geral <strong>diferente da indicada</strong> nos documentos do processo</li>
+          <li>
+            <span class="tag red">✗</span> Coordenação da SG responsável <strong>não preenchida ou desatualizada</strong>
+            <p>Campo dinâmico, sujeito a alterações por remessa entre CGAAs — deve ser revisado.</p>
+          </li>
+        </ul>
       </div>
+    </div>
+
+    <!-- col 2: Coordenação + exemplo -->
+    <div>
+      <div class="col-title">Coordenação da SG responsável</div>
+      <div class="flow-box cyan-border">
+        Fundamental para as <strong>estatísticas de gestão</strong>. Útil como filtro subsidiário da Conduta investigada, dada a divisão temática de competências entre as CGAAs.
+      </div>
+      <div class="example-box" style="margin-top:10px">
+        <strong>Exemplo real:</strong> Um processo foi considerado <strong>Unilateral</strong> por ter sido registrado como de responsabilidade da CGAA11, após tramitar pela SG-Triagem. Os autos falavam brevemente de abuso de posição dominante, sem definir claramente a Conduta. O campo <em>Coordenação da SG responsável</em> permitiu a inferência preliminar. O campo deve ser <strong>atualizado sobretudo após passar por unidades de triagem</strong>.
+      </div>
+      <div class="flow-box" style="margin-top:10px; font-size:12px; color:var(--gray)">
+        O correto preenchimento concorre para a qualidade da informação prestada para usuários internos e externos — a exemplo da <strong>OCDE</strong>, que anualmente solicita relatório estruturado com base na Conduta dos casos julgados.
+      </div>
+    </div>
+
+    <!-- col 3: Ações -->
+    <div>
+      <div class="col-title">Ações recomendadas</div>
       <div class="flow-box">
-        <span class="step-num">05</span>
-        Em caso de dúvida, consulte <strong>pares, chefia ou unidades responsáveis</strong>
+        <div class="step-row"><span class="step-num">01</span> <strong>Revisão própria e dos pares</strong> após cada etapa relevante do processo</div>
+        <div class="step-row"><span class="step-num">02</span> <strong>Consulte os documentos técnicos</strong> dos autos: Notas Técnicas, Pareceres, Votos</div>
+        <div class="step-row"><span class="step-num">03</span> <strong>Acompanhamento especial</strong> de processos que ainda não tiveram a Conduta determinada</div>
+        <div class="step-row"><span class="step-num">04</span> Utilize os <strong>Painéis BI</strong> (ex.: Cade em Números) para filtrar e identificar casos sem Conduta Geral assinalada</div>
+        <div class="step-row"><span class="step-num">05</span> Preencha e mantenha atualizado o campo <strong>Coordenação da SG responsável</strong></div>
       </div>
     </div>
 
@@ -707,22 +776,15 @@
     <div>
       <div class="col-title">Problemas mais comuns</div>
       <div class="flow-box">
-        <span class="tag red">✗</span> Falta de cadastro das partes envolvidas
+        <ul class="in-box-list">
+          <li><span class="tag red">✗</span> Falta de cadastro das partes envolvidas</li>
+          <li><span class="tag red">✗</span> <strong>Omissão no campo de valor da contribuição</strong> na tela de edição dos dados complementares das partes</li>
+          <li><span class="tag red">✗</span> Registro de valores incorretos ou inconsistentes com os termos do processo</li>
+          <li><span class="tag red">✗</span> Falta de registro das adesões posteriores e dos valores assumidos pelas novas partes compromissárias</li>
+          <li><span class="tag red">✗</span> Valores em <strong>UFIR sem conversão</strong> (1 Ufir = R$ 1,0641)</li>
+        </ul>
       </div>
-      <div class="flow-box">
-        <span class="tag red">✗</span> <strong>Omissão no campo de valor da contribuição</strong> na tela de edição dos dados complementares das partes
-      </div>
-      <div class="flow-box">
-        <span class="tag red">✗</span> Registro de valores incorretos ou inconsistentes com os termos do processo
-      </div>
-      <div class="flow-box">
-        <span class="tag red">✗</span> Falta de registro das adesões posteriores e dos valores assumidos pelas novas partes compromissárias
-      </div>
-      <div class="flow-box">
-        <span class="tag red">✗</span> Valores em <strong>UFIR sem conversão</strong> (1 Ufir = R$ 1,0641)
-      </div>
-
-      <div class="example-box" style="margin-top:14px">
+      <div class="example-box" style="margin-top:8px">
         <strong>Anote:</strong> 1 Ufir Federal = <strong>R$ 1,0641</strong>. Não confundir com Ufir-RJ. Ex.: 100.000 Ufirs = R$ 106.410 nos metadados.
       </div>
     </div>
@@ -731,28 +793,20 @@
     <div>
       <div class="col-title">Como registrar corretamente</div>
       <div class="flow-box">
-        <span class="step-num">01</span>
-        Acesse a aba <strong>Análise do Cade</strong> no processo finalístico do TCC
-      </div>
-      <div class="flow-box">
-        <span class="step-num">02</span>
-        Verifique se <strong>todas as partes obrigadas</strong> estão devidamente cadastradas
-      </div>
-      <div class="flow-box">
-        <span class="step-num">03</span>
-        Clique no <strong>botão à direita</strong> do campo de cada parte para complementar dados com o valor da contribuição
-      </div>
-      <div class="flow-box">
-        <span class="step-num">04</span>
-        Confirme se o campo <strong>"Total de Contribuições Pecuniárias"</strong> reflete corretamente a soma dos valores do voto
+        <div class="step-row"><span class="step-num">01</span> Acesse a aba <strong>Análise do Cade</strong> no processo finalístico do TCC</div>
+        <div class="step-row"><span class="step-num">02</span> Verifique se <strong>todas as partes obrigadas</strong> estão devidamente cadastradas</div>
+        <div class="step-row"><span class="step-num">03</span> Clique no <strong>botão à direita</strong> do campo de cada parte para complementar dados com o valor da contribuição</div>
+        <div class="step-row"><span class="step-num">04</span> Confirme se o campo <strong>"Total de Contribuições Pecuniárias"</strong> reflete corretamente a soma dos valores do voto</div>
       </div>
 
       <div class="col-title" style="margin-top:16px">Consequências das falhas</div>
-      <ul class="bullet-list">
-        <li>Estatísticas incompletas nos <strong>painéis internos</strong></li>
-        <li>Relatórios incorretos para <strong>órgãos de controle, mídia e organismos internacionais</strong></li>
-        <li>TCCs <strong>subdimensionados</strong> nos dados institucionais</li>
-      </ul>
+      <div class="flow-box">
+        <ul class="bullet-list" style="margin:0">
+          <li>Estatísticas incompletas nos <strong>painéis internos</strong></li>
+          <li>Relatórios incorretos para <strong>órgãos de controle, mídia e organismos internacionais</strong></li>
+          <li>TCCs <strong>subdimensionados</strong> nos dados institucionais</li>
+        </ul>
+      </div>
     </div>
 
   </div>
@@ -781,7 +835,7 @@
 
   <div class="spot-content">
 
-    <!-- col 1: Como registrar -->
+    <!-- col 1: Como registrar (fluxo com arrows — mantido separado) -->
     <div>
       <div class="col-title">Como registrar</div>
       <div class="flow-box">
@@ -818,30 +872,187 @@
     <div>
       <div class="col-title">Para não confundir</div>
       <div class="flow-box">
-        <strong>Voto vogal:</strong> aquele que não é do relator
-      </div>
-      <div class="flow-box">
-        <strong>Voto vista:</strong> do Conselheiro que pediu vista do processo
-      </div>
-      <div class="flow-box">
-        <strong>Voto condutor:</strong> o que obteve mais adesões (maioria) e definiu o resultado
+        <ul class="in-box-list">
+          <li><strong>Voto vogal:</strong> aquele que não é do relator</li>
+          <li><strong>Voto vista:</strong> do Conselheiro que pediu vista do processo</li>
+          <li><strong>Voto condutor:</strong> o que obteve mais adesões (maioria) e definiu o resultado</li>
+        </ul>
       </div>
 
       <div class="col-title" style="margin-top:16px">Falhas comuns</div>
       <div class="flow-box">
-        <span class="tag red">✗</span> Não registrar todos os votos
-      </div>
-      <div class="flow-box">
-        <span class="tag red">✗</span> Deixar campos em branco (ex.: Prolator ausente)
+        <ul class="in-box-list">
+          <li><span class="tag red">✗</span> Não registrar todos os votos</li>
+          <li><span class="tag red">✗</span> Deixar campos em branco (ex.: Prolator ausente)</li>
+        </ul>
       </div>
 
       <div class="col-title" style="margin-top:16px">Impactos observados</div>
-      <ul class="bullet-list">
-        <li>Em TCC, <strong>sem voto não há relator visível</strong> — TCC não tem campo próprio de distribuição</li>
-        <li>Impede correlação entre finalísticos em painéis de <strong>Julgados e Estoque</strong></li>
-        <li>Afeta análises de <strong>produtividade e participação</strong> dos Conselheiros</li>
-        <li style="color: var(--gold)"><strong>80% dos TCC julgados em 2025 ainda não têm votos registrados</strong></li>
-      </ul>
+      <div class="flow-box">
+        <ul class="bullet-list" style="margin:0">
+          <li>Em TCC, <strong>sem voto não há relator visível</strong> — TCC não tem campo próprio de distribuição</li>
+          <li>Impede correlação entre finalísticos em painéis de <strong>Julgados e Estoque</strong></li>
+          <li>Afeta análises de <strong>produtividade e participação</strong> dos Conselheiros</li>
+          <li style="color: var(--gold)"><strong>80% dos TCC julgados em 2025 ainda não têm votos registrados</strong></li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+  <div class="spot-footer">As demais edições do SPOT estão disponíveis neste portal &nbsp;|&nbsp; SPOT SAGPRO</div>
+</div>
+</div>
+
+
+<!-- ════════════════════════════════════════════
+     SPOT 005
+     ════════════════════════════════════════════ -->
+<div id="s005" class="section">
+<div class="spot-page">
+  <div class="spot-topbar">
+    <div>
+      <div class="spot-brand"><span>SPOT</span> 005</div>
+      <div class="spot-number-title">
+        <div class="spot-edition">5ª Edição — Novembro 2025</div>
+        <div class="spot-main-title">Espelhos de preenchimento</div>
+        <div class="spot-main-sub">Quem preenche cada campo? — AC, TCC, Conduta, APAC e Consulta</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="spot-section-label">Instrumento oficial de apoio ao preenchimento dos metadados</div>
+
+  <div class="spot-content">
+
+    <!-- col 1: O que são + espelhos disponíveis -->
+    <div>
+      <div class="col-title">Para que servem os Espelhos?</div>
+      <div class="flow-box cyan-border">
+        Consolidam, em documento único, <strong>todos os campos</strong> do tipo finalístico, <strong>quem é responsável</strong> e as <strong>etapas de conferência</strong> que cada unidade deve observar.
+      </div>
+      <div class="flow-box">
+        <strong>Organizados por aba do SEI:</strong><br>
+        <span style="color:var(--gray); font-size:12px">Características do Processo · Incidentes Processuais · Análise do Cade</span>
+      </div>
+
+      <div class="col-title" style="margin-top:14px">Espelhos disponíveis</div>
+      <div class="flow-box">
+        <ul class="in-box-list">
+          <li><span class="tag green">✓</span> Espelho <strong>AC</strong> (Ordinário e Sumário)</li>
+          <li><span class="tag green">✓</span> Espelho <strong>TCC</strong></li>
+          <li><span class="tag green">✓</span> Espelho <strong>Conduta</strong> (PP, IA e PA)</li>
+          <li><span class="tag green">✓</span> Espelho <strong>APAC</strong></li>
+          <li><span class="tag green">✓</span> Espelho <strong>Consulta</strong></li>
+        </ul>
+      </div>
+
+      <div class="example-box" style="margin-top:8px">
+        <strong>Exemplo prático — CDV:</strong> A implantação do Circuito Deliberativo Virtual trouxe dúvidas sobre quem/o quê/quando preencher. A CGP criou um anexo aos espelhos definindo as instruções para processos no CDV. Resultado: baixíssimo índice de inconsistências nessa parte.
+      </div>
+    </div>
+
+    <!-- col 2: Por que importa + como usar -->
+    <div>
+      <div class="col-title">Por que isso importa</div>
+      <div class="flow-box">
+        <ul class="bullet-list" style="margin:0">
+          <li><strong>Elimina divergências</strong> entre unidades sobre responsabilidades</li>
+          <li>Reduz <strong>lacunas nos metadados</strong> que afetam painéis e indicadores</li>
+          <li>Evita inconsistências em campos decisivos: votos, teor de decisão, valores de multa, contribuições, mercados relevantes e distribuição</li>
+          <li>Diminui <strong>retrabalho e atrasos</strong> na consolidação de dados</li>
+        </ul>
+      </div>
+
+      <div class="col-title" style="margin-top:16px">Como usar no dia a dia</div>
+      <div class="flow-box">
+        <div class="step-row"><span class="step-num">01</span> <strong>Consulte o espelho ao iniciar</strong> o preenchimento de um processo</div>
+        <div class="step-row"><span class="step-num">02</span> Use-o para <strong>corrigir processos antigos</strong> quando for atribuição da sua área</div>
+        <div class="step-row"><span class="step-num">03</span> Em dúvida entre unidades, <strong>o espelho é a fonte oficial</strong> — persistindo, encaminhe à CGP</div>
+        <div class="step-row"><span class="step-num">04</span> Em <strong>revisões de conformidade</strong>, consulte-o primeiro</div>
+        <div class="step-row"><span class="step-num">05</span> Em <strong>treinamentos e onboarding</strong>, use o espelho como material obrigatório</div>
+      </div>
+    </div>
+
+  </div>
+  <div class="spot-footer">As demais edições do SPOT estão disponíveis neste portal &nbsp;|&nbsp; SPOT SAGPRO</div>
+</div>
+</div>
+
+
+<!-- ════════════════════════════════════════════
+     SPOT 006
+     ════════════════════════════════════════════ -->
+<div id="s006" class="section">
+<div class="spot-page">
+  <div class="spot-topbar">
+    <div>
+      <div class="spot-brand"><span>SPOT</span> 006</div>
+      <div class="spot-number-title">
+        <div class="spot-edition">6ª Edição — Dezembro 2025</div>
+        <div class="spot-main-title">Painel Espelho</div>
+        <div class="spot-main-sub">Construindo boas práticas de preenchimento dos metadados</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="spot-section-label">Painel interativo e colaborativo — quem · o que · quando · boas práticas</div>
+
+  <div class="spot-content three-col">
+
+    <!-- col 1: O que é + estrutura -->
+    <div>
+      <div class="col-title">O que é o Painel Espelho?</div>
+      <div class="flow-box cyan-border">
+        Painel <strong>interativo e colaborativo</strong> que reúne em um só lugar:<br>
+        <span style="color:var(--cyan2)">quem preenche · o que preencher · quando preencher · boas práticas</span>
+      </div>
+
+      <div class="col-title" style="margin-top:14px">Das planilhas ao painel</div>
+      <div class="flow-box">
+        Os espelhos em planilha mostram <strong>quem é responsável</strong>. O Painel Espelho vai além:<br>
+        <span style="color:var(--gray); font-size:12px">atualizações contínuas · rotinas reais das áreas · consulta rápida por tipo, aba ou campo</span>
+      </div>
+
+      <div class="col-title" style="margin-top:14px">O que você encontra</div>
+      <div class="flow-box">
+        <span class="step-num">CONTEÚDO</span>
+        Campos por <strong>tipo finalístico</strong> · unidade responsável · <strong>quando preencher</strong> · boas práticas consolidadas
+      </div>
+    </div>
+
+    <!-- col 2: Vivo e colaborativo + por que importa -->
+    <div>
+      <div class="col-title">Vivo e Colaborativo</div>
+      <div class="flow-box cyan-border">
+        As áreas podem contribuir com <strong>boas práticas</strong>, rotinas de preenchimento e ajustes baseados na prática. As sugestões são avaliadas pela <strong>CGP</strong>, com apoio da SAGPRO.
+      </div>
+
+      <div class="col-title" style="margin-top:14px">Por que isso importa</div>
+      <div class="flow-box">
+        <span style="font-size:15px; font-weight:700; color:var(--cyan)">Menos retrabalho.</span><br>
+        <span style="font-size:15px; font-weight:700; color:var(--cyan)">Menos divergência.</span><br>
+        <span style="font-size:15px; font-weight:700; color:var(--white)">Mais qualidade nos dados e nos painéis.</span>
+      </div>
+
+      <div class="example-box" style="margin-top:10px">
+        <strong>Exemplo:</strong> Campo TCC — Votos. Unidade: DIAP. 1º Preenchimento: incluído à Certidão de Julgamento. Boas práticas: preencher com o Voto do Relator, que supre a falta do campo Distribuição nos metadados de TCC e permite contabilizar o processo.
+      </div>
+    </div>
+
+    <!-- col 3: Ações -->
+    <div>
+      <div class="col-title">Ações recomendadas</div>
+      <div class="flow-box">
+        <div class="step-row"><span class="step-num">01</span> Consulte o painel <strong>antes de iniciar</strong> o preenchimento</div>
+        <div class="step-row"><span class="step-num">02</span> Use-o como <strong>primeira fonte de consulta</strong></div>
+        <div class="step-row"><span class="step-num">03</span> Verifique o campo <strong>"Quando preencher"</strong> antes de avançar etapas</div>
+        <div class="step-row"><span class="step-num">04</span> Utilize-o para <strong>revisar processos antigos</strong> (legado)</div>
+        <div class="step-row"><span class="step-num">05</span> Adote-o em <strong>treinamentos e onboarding</strong></div>
+        <div class="step-row"><span class="step-num">06</span> Ao identificar rotina consolidada, <strong>contribua com o painel</strong></div>
+      </div>
+      <div class="flow-box cyan-border">
+        <span class="step-num">07</span> Em caso de dúvida: <strong>SAGPRO ou CGP</strong>
+      </div>
     </div>
 
   </div>
@@ -874,43 +1085,34 @@
     <div>
       <div class="col-title">Quando é analítico?</div>
       <div class="flow-box">
-        <span class="tag orange">Atenção</span><br>
-        O dado <strong>não pode ser extraído de um único documento</strong>
-      </div>
-      <div class="flow-box">
-        <span class="tag orange">Atenção</span><br>
-        É necessário identificar <strong>em que fase o processo se encontra</strong>
-      </div>
-      <div class="flow-box">
-        <span class="tag orange">Atenção</span><br>
-        O registro depende do <strong>histórico e da evolução</strong> do processo
+        <ul class="in-box-list">
+          <li><span class="tag orange">Atenção</span> O dado <strong>não pode ser extraído de um único documento</strong></li>
+          <li><span class="tag orange">Atenção</span> É necessário identificar <strong>em que fase o processo se encontra</strong></li>
+          <li><span class="tag orange">Atenção</span> O registro depende do <strong>histórico e da evolução</strong> do processo</li>
+        </ul>
       </div>
 
       <div class="col-title" style="margin-top:16px">O que analisar antes de preencher</div>
       <div class="flow-box">
-        <span class="step-num">01</span> Ler a <strong>nota técnica</strong>
-      </div>
-      <div class="flow-box">
-        <span class="step-num">02</span> Verificar o <strong>relatório e o voto</strong>, quando houver
-      </div>
-      <div class="flow-box">
-        <span class="step-num">03</span> Entender a <strong>linha do tempo</strong> do processo
-      </div>
-      <div class="flow-box">
-        <span class="step-num">04</span> Identificar se é <strong>julgamento de mérito ou cumprimento</strong> de decisão
+        <div class="step-row"><span class="step-num">01</span> Ler a <strong>nota técnica</strong></div>
+        <div class="step-row"><span class="step-num">02</span> Verificar o <strong>relatório e o voto</strong>, quando houver</div>
+        <div class="step-row"><span class="step-num">03</span> Entender a <strong>linha do tempo</strong> do processo</div>
+        <div class="step-row"><span class="step-num">04</span> Identificar se é <strong>julgamento de mérito ou cumprimento</strong> de decisão</div>
       </div>
     </div>
 
     <!-- col 2 -->
     <div>
       <div class="col-title">Nem todo movimento gera lançamento</div>
-      <ul class="bullet-list">
-        <li>Registrar em <strong>campos específicos de cumprimento</strong>, quando existentes</li>
-        <li><strong>Não registrar</strong> como novo julgamento ou recurso se não for o caso</li>
-        <li>Trazer a situação para <strong>avaliação antes</strong> de qualquer preenchimento</li>
-      </ul>
+      <div class="flow-box">
+        <ul class="bullet-list" style="margin:0">
+          <li>Registrar em <strong>campos específicos de cumprimento</strong>, quando existentes</li>
+          <li><strong>Não registrar</strong> como novo julgamento ou recurso se não for o caso</li>
+          <li>Trazer a situação para <strong>avaliação antes</strong> de qualquer preenchimento</li>
+        </ul>
+      </div>
 
-      <div class="example-box" style="margin-top:14px">
+      <div class="example-box" style="margin-top:10px">
         <strong>Exemplo real:</strong> AC Ordinário julgado em 2014 com TCD continuou gerando decisões sobre cumprimento até 2025. Em 2025, houve embargo exclusivo à execução — esse movimento <strong>não reabriu o mérito</strong> nem alterou o julgamento de 2014. Contexto só claro com a leitura do histórico.
       </div>
 
@@ -952,11 +1154,10 @@
       <div class="flow-box cyan-border">
         Inserção de documento com nível de acesso <strong>restrito</strong> em autos públicos, sem avaliação dos impactos sistêmicos
       </div>
+
       <div class="col-title" style="margin-top:14px">Por que ocorre?</div>
       <div class="flow-box">
-        Os sistemas externos leem a classificação registrada no banco de dados. A existência de documento restrito vinculado <strong>gera tratamento restritivo</strong> para fins de divulgação.
-      </div>
-      <div class="flow-box">
+        Os sistemas externos leem a classificação registrada no banco de dados. A existência de documento restrito vinculado <strong>gera tratamento restritivo</strong> para fins de divulgação.<br><br>
         <span class="tag orange">⚠</span> A ausência de "chavinha" visível no topo do processo <strong>não dispensa</strong> a conferência da árvore processual.
       </div>
     </div>
@@ -965,19 +1166,15 @@
     <div>
       <div class="col-title">O que pode acontecer</div>
       <div class="flow-box">
-        <span class="tag red">✗</span> Processo some dos <strong>painéis estatísticos</strong>
-      </div>
-      <div class="flow-box">
-        <span class="tag red">✗</span> Não aparece na <strong>consulta processual externa</strong>
-      </div>
-      <div class="flow-box">
-        <span class="tag red">✗</span> Excluído da <strong>pesquisa avançada de jurisprudência</strong>
-      </div>
-      <div class="flow-box">
-        <span class="tag red">✗</span> Invisível na <strong>busca pública de condutas</strong>
+        <ul class="in-box-list">
+          <li><span class="tag red">✗</span> Processo some dos <strong>painéis estatísticos</strong></li>
+          <li><span class="tag red">✗</span> Não aparece na <strong>consulta processual externa</strong></li>
+          <li><span class="tag red">✗</span> Excluído da <strong>pesquisa avançada de jurisprudência</strong></li>
+          <li><span class="tag red">✗</span> Invisível na <strong>busca pública de condutas</strong></li>
+        </ul>
       </div>
 
-      <div class="example-box" style="margin-top:12px">
+      <div class="example-box" style="margin-top:8px">
         <strong>Exemplo real:</strong> Processo classificado como público não aparecia em painéis nem em consultas externas. Após análise, identificou-se documento restrito na árvore com apartado vinculado. O ajuste do tratamento documental <strong>restabeleceu a visibilidade</strong>.
       </div>
     </div>
@@ -986,20 +1183,10 @@
     <div>
       <div class="col-title">Ações recomendadas</div>
       <div class="flow-box">
-        <span class="step-num">01</span>
-        Verifique se há <strong>documento restrito</strong> na árvore processual
-      </div>
-      <div class="flow-box">
-        <span class="step-num">02</span>
-        Confirme se existe <strong>apartado de acesso restrito</strong> vinculado
-      </div>
-      <div class="flow-box">
-        <span class="step-num">03</span>
-        Avalie se a restrição é <strong>apenas documental</strong> ou deve abranger todo o processo
-      </div>
-      <div class="flow-box">
-        <span class="step-num">04</span>
-        Se documento sensível, verifique adequação do <strong>apartado de acesso restrito</strong>
+        <div class="step-row"><span class="step-num">01</span> Verifique se há <strong>documento restrito</strong> na árvore processual</div>
+        <div class="step-row"><span class="step-num">02</span> Confirme se existe <strong>apartado de acesso restrito</strong> vinculado</div>
+        <div class="step-row"><span class="step-num">03</span> Avalie se a restrição é <strong>apenas documental</strong> ou deve abranger todo o processo</div>
+        <div class="step-row"><span class="step-num">04</span> Se documento sensível, verifique adequação do <strong>apartado de acesso restrito</strong></div>
       </div>
       <div class="flow-box cyan-border">
         Se o processo não aparecer em painel ou consulta externa: <strong>avise ao Protocolo/CGP</strong>
@@ -1032,7 +1219,7 @@
 
   <div class="spot-content">
 
-    <!-- col 1: fluxo do campo -->
+    <!-- col 1: fluxo do campo (com arrows — mantido separado) -->
     <div>
       <div class="col-title">O campo e seu fluxo</div>
       <div class="flow-box">
@@ -1064,36 +1251,22 @@
     <div>
       <div class="col-title">Ações recomendadas</div>
       <div class="flow-box">
-        <span class="step-num">01</span>
-        <strong>Identifique os documentos:</strong> decisão recorrida, recursos interpostos e nova decisão
-      </div>
-      <div class="flow-box">
-        <span class="step-num">02</span>
-        Use <strong>"Pendente"</strong> enquanto houver prazo recursal ou recurso não julgado
-      </div>
-      <div class="flow-box">
-        <span class="step-num">03</span>
-        Atualize para <strong>"Sim"</strong> com a interposição do recurso
-      </div>
-      <div class="flow-box">
-        <span class="step-num">04</span>
-        Preencha com base na <strong>sessão que julgou o recurso</strong>
-      </div>
-      <div class="flow-box">
-        <span class="step-num">05</span>
-        Encerrado o prazo, registre o <strong>trânsito em julgado</strong> (campo + data)
-      </div>
-      <div class="flow-box">
-        <span class="step-num">06</span>
-        Em caso de dúvida, consulte pares ou o <strong>Painel Espelho</strong>
+        <div class="step-row"><span class="step-num">01</span> <strong>Identifique os documentos:</strong> decisão recorrida, recursos interpostos e nova decisão</div>
+        <div class="step-row"><span class="step-num">02</span> Use <strong>"Pendente"</strong> enquanto houver prazo recursal ou recurso não julgado</div>
+        <div class="step-row"><span class="step-num">03</span> Atualize para <strong>"Sim"</strong> com a interposição do recurso</div>
+        <div class="step-row"><span class="step-num">04</span> Preencha com base na <strong>sessão que julgou o recurso</strong></div>
+        <div class="step-row"><span class="step-num">05</span> Encerrado o prazo, registre o <strong>trânsito em julgado</strong> (campo + data)</div>
+        <div class="step-row"><span class="step-num">06</span> Em caso de dúvida, consulte pares ou o <strong>Painel Espelho</strong></div>
       </div>
 
       <div class="col-title" style="margin-top:14px">Por que é importante</div>
-      <ul class="bullet-list">
-        <li>O recurso <strong>define a decisão final</strong> do processo</li>
-        <li>Preenchimento inconsistente <strong>altera a história</strong> do processo</li>
-        <li>Compromete dados em <strong>painéis e relatórios</strong> institucionais</li>
-      </ul>
+      <div class="flow-box">
+        <ul class="bullet-list" style="margin:0">
+          <li>O recurso <strong>define a decisão final</strong> do processo</li>
+          <li>Preenchimento inconsistente <strong>altera a história</strong> do processo</li>
+          <li>Compromete dados em <strong>painéis e relatórios</strong> institucionais</li>
+        </ul>
+      </div>
     </div>
 
   </div>
@@ -1160,34 +1333,30 @@
           </tr>
         </tbody>
       </table>
-      <p style="font-size:10.5px; color:var(--gray); margin-top:8px; font-style:italic">* Os metadados de APAC estão em processo de revisão e melhoria — não foram detalhados nesta versão do Guia.</p>
+      <p style="font-size:11px; color:var(--gray); margin-top:8px; font-style:italic">* Os metadados de APAC estão em processo de revisão e melhoria — não foram detalhados nesta versão do Guia.</p>
     </div>
   </div>
 
   <div class="spot-content" style="padding-top:0">
     <div>
       <div class="col-title">Por que isso importa</div>
-      <ul class="bullet-list">
-        <li>Reduz divergências sobre <strong>responsabilidades entre unidades</strong></li>
-        <li>Evita <strong>lacunas em metadados críticos</strong></li>
-        <li>Garante alinhamento entre <strong>voto, decisão e dados no SEI</strong></li>
-        <li>Aumenta a qualidade dos <strong>painéis, estudos e indicadores</strong> do Cade</li>
-        <li>Diminui retrabalho em revisões, retificações e respostas a demandas</li>
-      </ul>
+      <div class="flow-box">
+        <ul class="bullet-list" style="margin:0">
+          <li>Reduz divergências sobre <strong>responsabilidades entre unidades</strong></li>
+          <li>Evita <strong>lacunas em metadados críticos</strong></li>
+          <li>Garante alinhamento entre <strong>voto, decisão e dados no SEI</strong></li>
+          <li>Aumenta a qualidade dos <strong>painéis, estudos e indicadores</strong> do Cade</li>
+          <li>Diminui retrabalho em revisões, retificações e respostas a demandas</li>
+        </ul>
+      </div>
     </div>
     <div>
       <div class="col-title">Ações recomendadas</div>
       <div class="flow-box">
-        <span class="step-num">01</span> Deixe o Guia <strong>fixado como favorito</strong> para consulta rápida
-      </div>
-      <div class="flow-box">
-        <span class="step-num">02</span> Confirme necessidade de preenchimento <strong>antes de dar andamento</strong> ao processo
-      </div>
-      <div class="flow-box">
-        <span class="step-num">03</span> Padronize o <strong>fluxo interno do Gabinete</strong> — metadados completos antes do envio do voto à sessão
-      </div>
-      <div class="flow-box">
-        <span class="step-num">04</span> Inclua o tema no <strong>onboarding</strong> de novos assessores e servidores
+        <div class="step-row"><span class="step-num">01</span> Deixe o Guia <strong>fixado como favorito</strong> para consulta rápida</div>
+        <div class="step-row"><span class="step-num">02</span> Confirme necessidade de preenchimento <strong>antes de dar andamento</strong> ao processo</div>
+        <div class="step-row"><span class="step-num">03</span> Padronize o <strong>fluxo interno do Gabinete</strong> — metadados completos antes do envio do voto à sessão</div>
+        <div class="step-row"><span class="step-num">04</span> Inclua o tema no <strong>onboarding</strong> de novos assessores e servidores</div>
       </div>
     </div>
   </div>
@@ -1234,324 +1403,34 @@
       </div>
 
       <div class="col-title" style="margin-top:18px; color:var(--gold)">O processo de adesão não finaliza no julgamento</div>
-      <div style="font-size:12px; color:var(--white); line-height:1.55; margin-bottom:10px">
+      <div class="flow-box">
         O registro da adesão não termina com o julgamento ou com os registros no processo apartado. Para existir nos painéis e nas informações consolidadas, a adesão precisa estar nos metadados do processo finalístico <strong>Requerimento de TCC</strong>.
+        <ul class="bullet-list" style="margin-top:10px">
+          <li>A parte não aparece como <strong>compromissária</strong></li>
+          <li>O valor não é <strong>contabilizado</strong></li>
+          <li>O TCC fica <strong>incompleto nos dados</strong></li>
+        </ul>
       </div>
-      <ul class="bullet-list">
-        <li>A parte não aparece como <strong>compromissária</strong></li>
-        <li>O valor não é <strong>contabilizado</strong></li>
-        <li>O TCC fica <strong>incompleto nos dados</strong></li>
-      </ul>
     </div>
 
     <!-- col 2: DIAP steps -->
     <div>
       <div class="col-title">No processo finalístico do TCC, a DIAP</div>
       <div class="flow-box">
-        <span class="step-num">01</span>
-        Cadastra a parte aderente pelo <strong>ícone da prancheta</strong>
-      </div>
-      <div class="flow-box">
-        <span class="step-num">02</span>
-        Acessa os <strong>metadados</strong> desse processo e localiza a parte cadastrada
-      </div>
-      <div class="flow-box">
-        <span class="step-num">03</span>
-        Acessa o botão de ação para editar os <strong>complementos da parte</strong>
-      </div>
-      <div class="flow-box">
-        <span class="step-num">04</span>
-        Preenche <strong>"SIM"</strong> no campo <em>Aderiu ao TCC</em>
-      </div>
-      <div class="flow-box cyan-border">
-        <span class="step-num">05</span>
-        Inclui o <strong>valor da contribuição</strong>, se houver
+        <div class="step-row"><span class="step-num">01</span> Cadastra a parte aderente pelo <strong>ícone da prancheta</strong></div>
+        <div class="step-row"><span class="step-num">02</span> Acessa os <strong>metadados</strong> desse processo e localiza a parte cadastrada</div>
+        <div class="step-row"><span class="step-num">03</span> Acessa o botão de ação para editar os <strong>complementos da parte</strong></div>
+        <div class="step-row"><span class="step-num">04</span> Preenche <strong>"SIM"</strong> no campo <em>Aderiu ao TCC</em></div>
+        <div class="step-row"><span class="step-num">05</span> Inclui o <strong>valor da contribuição</strong>, se houver</div>
       </div>
 
-      <div class="example-box" style="margin-top:12px">
+      <div class="example-box" style="margin-top:10px">
         Se a parte estiver cadastrada no processo principal de Conduta que originou o TCC, acesse seus metadados e lance, no complemento da parte, o <strong>número do processo do TCC</strong> ao qual aderiu.
       </div>
     </div>
 
   </div>
   <div class="spot-footer">Metadados bem preenchidos garantem informação confiável, integração entre processos e qualidade nas estatísticas do Cade &nbsp;|&nbsp; SPOT SAGPRO</div>
-</div>
-</div>
-
-
-<!-- ════════════════════════════════════════════
-     SPOT 002
-     ════════════════════════════════════════════ -->
-<div id="s002" class="section">
-<div class="spot-page">
-  <div class="spot-topbar">
-    <div>
-      <div class="spot-brand"><span>SPOT</span> 002</div>
-      <div class="spot-number-title">
-        <div class="spot-edition">2ª Edição — Agosto 2025</div>
-        <div class="spot-main-title">Metadados de Conduta. Mas qual Conduta?</div>
-        <div class="spot-main-sub">Campo Conduta Geral e Coordenação da SG responsável — PP / IA / PA</div>
-      </div>
-    </div>
-  </div>
-
-  <div class="spot-section-label">Metadados de Conduta (PP / IA / PA) — Características do Processo</div>
-
-  <div class="spot-content three-col">
-
-    <!-- col 1: O campo -->
-    <div>
-      <div class="col-title">O campo Conduta Geral</div>
-      <div class="flow-box cyan-border">
-        <span class="step-num">TIPOS DISPONÍVEIS</span>
-        <strong>Cartel</strong> &nbsp;·&nbsp; <strong>Influência de Conduta Uniforme</strong> &nbsp;·&nbsp; <strong>Unilateral</strong>
-      </div>
-      <div class="col-title" style="margin-top:14px">Falhas mais comuns</div>
-      <div class="flow-box">
-        <span class="tag red">✗</span> <strong>Nenhuma Conduta Geral assinalada</strong>
-        <p style="font-size:11px; color:var(--gray); margin-top:4px; font-style:italic">Em alguns casos, a conduta não é identificada na triagem. É fundamental acompanhar o processo para preencher tão logo ela seja indicada nas Notas Técnicas, Pareceres ou outros documentos.</p>
-      </div>
-      <div class="flow-box">
-        <span class="tag red">✗</span> Conduta Geral <strong>diferente da indicada</strong> nos documentos do processo
-      </div>
-      <div class="flow-box">
-        <span class="tag red">✗</span> Coordenação da SG responsável <strong>não preenchida ou desatualizada</strong>
-        <p style="font-size:11px; color:var(--gray); margin-top:4px; font-style:italic">Campo dinâmico, sujeito a alterações por remessa entre CGAAs — deve ser revisado.</p>
-      </div>
-    </div>
-
-    <!-- col 2: Coordenação + exemplo -->
-    <div>
-      <div class="col-title">Coordenação da SG responsável</div>
-      <div class="flow-box cyan-border">
-        Fundamental para as <strong>estatísticas de gestão</strong>. Útil como filtro subsidiário da Conduta investigada, dada a divisão temática de competências entre as CGAAs.
-      </div>
-      <div class="example-box" style="margin-top:10px">
-        <strong>Exemplo real:</strong> Um processo foi considerado <strong>Unilateral</strong> por ter sido registrado como de responsabilidade da CGAA11, após tramitar pela SG-Triagem. Os autos falavam brevemente de abuso de posição dominante, sem definir claramente a Conduta. O campo <em>Coordenação da SG responsável</em> permitiu a inferência preliminar. O campo deve ser <strong>atualizado sobretudo após passar por unidades de triagem</strong>.
-      </div>
-      <div class="flow-box" style="margin-top:10px; font-size:11.5px; color:var(--gray)">
-        O correto preenchimento concorre para a qualidade da informação prestada para usuários internos e externos — a exemplo da <strong>OCDE</strong>, que anualmente solicita relatório estruturado com base na Conduta dos casos julgados.
-      </div>
-    </div>
-
-    <!-- col 3: Ações -->
-    <div>
-      <div class="col-title">Ações recomendadas</div>
-      <div class="flow-box">
-        <span class="step-num">01</span>
-        <strong>Revisão própria e dos pares</strong> após cada etapa relevante do processo
-      </div>
-      <div class="flow-box">
-        <span class="step-num">02</span>
-        <strong>Consulte os documentos técnicos</strong> dos autos: Notas Técnicas, Pareceres, Votos
-      </div>
-      <div class="flow-box">
-        <span class="step-num">03</span>
-        <strong>Acompanhamento especial</strong> de processos que ainda não tiveram a Conduta determinada
-      </div>
-      <div class="flow-box">
-        <span class="step-num">04</span>
-        Utilize os <strong>Painéis BI</strong> (ex.: Cade em Números) para filtrar e identificar casos sem Conduta Geral assinalada
-      </div>
-      <div class="flow-box cyan-border">
-        <span class="step-num">05</span>
-        Preencha e mantenha atualizado o campo <strong>Coordenação da SG responsável</strong>
-      </div>
-    </div>
-
-  </div>
-  <div class="spot-footer">As demais edições do SPOT estão disponíveis neste portal &nbsp;|&nbsp; SPOT SAGPRO</div>
-</div>
-</div>
-
-
-<!-- ════════════════════════════════════════════
-     SPOT 005
-     ════════════════════════════════════════════ -->
-<div id="s005" class="section">
-<div class="spot-page">
-  <div class="spot-topbar">
-    <div>
-      <div class="spot-brand"><span>SPOT</span> 005</div>
-      <div class="spot-number-title">
-        <div class="spot-edition">5ª Edição — Novembro 2025</div>
-        <div class="spot-main-title">Espelhos de preenchimento</div>
-        <div class="spot-main-sub">Quem preenche cada campo? — AC, TCC, Conduta, APAC e Consulta</div>
-      </div>
-    </div>
-  </div>
-
-  <div class="spot-section-label">Instrumento oficial de apoio ao preenchimento dos metadados</div>
-
-  <div class="spot-content">
-
-    <!-- col 1: O que são + espelhos disponíveis -->
-    <div>
-      <div class="col-title">Para que servem os Espelhos?</div>
-      <div class="flow-box cyan-border">
-        Consolidam, em documento único, <strong>todos os campos</strong> do tipo finalístico, <strong>quem é responsável</strong> e as <strong>etapas de conferência</strong> que cada unidade deve observar.
-      </div>
-      <div class="flow-box">
-        <strong>Organizados por aba do SEI:</strong><br>
-        <span style="color:var(--gray); font-size:11px">Características do Processo · Incidentes Processuais · Análise do Cade</span>
-      </div>
-
-      <div class="col-title" style="margin-top:14px">Espelhos disponíveis</div>
-      <div class="flow-box">
-        <span class="tag green">✓</span> Espelho <strong>AC</strong> (Ordinário e Sumário)
-      </div>
-      <div class="flow-box">
-        <span class="tag green">✓</span> Espelho <strong>TCC</strong>
-      </div>
-      <div class="flow-box">
-        <span class="tag green">✓</span> Espelho <strong>Conduta</strong> (PP, IA e PA)
-      </div>
-      <div class="flow-box">
-        <span class="tag green">✓</span> Espelho <strong>APAC</strong>
-      </div>
-      <div class="flow-box">
-        <span class="tag green">✓</span> Espelho <strong>Consulta</strong>
-      </div>
-
-      <div class="example-box" style="margin-top:12px">
-        <strong>Exemplo prático — CDV:</strong> A implantação do Circuito Deliberativo Virtual trouxe dúvidas sobre quem/o quê/quando preencher. A CGP criou um anexo aos espelhos definindo as instruções para processos no CDV. Resultado: baixíssimo índice de inconsistências nessa parte.
-      </div>
-    </div>
-
-    <!-- col 2: Por que importa + como usar -->
-    <div>
-      <div class="col-title">Por que isso importa</div>
-      <ul class="bullet-list">
-        <li><strong>Elimina divergências</strong> entre unidades sobre responsabilidades</li>
-        <li>Reduz <strong>lacunas nos metadados</strong> que afetam painéis e indicadores</li>
-        <li>Evita inconsistências em campos decisivos: votos, teor de decisão, valores de multa, contribuições, mercados relevantes e distribuição</li>
-        <li>Diminui <strong>retrabalho e atrasos</strong> na consolidação de dados</li>
-      </ul>
-
-      <div class="col-title" style="margin-top:16px">Como usar no dia a dia</div>
-      <div class="flow-box">
-        <span class="step-num">01</span>
-        <strong>Consulte o espelho ao iniciar</strong> o preenchimento de um processo
-      </div>
-      <div class="flow-box">
-        <span class="step-num">02</span>
-        Use-o para <strong>corrigir processos antigos</strong> quando for atribuição da sua área
-      </div>
-      <div class="flow-box">
-        <span class="step-num">03</span>
-        Em dúvida entre unidades, <strong>o espelho é a fonte oficial</strong> — persistindo, encaminhe à CGP
-      </div>
-      <div class="flow-box">
-        <span class="step-num">04</span>
-        Em <strong>revisões de conformidade</strong>, consulte-o primeiro
-      </div>
-      <div class="flow-box cyan-border">
-        <span class="step-num">05</span>
-        Em <strong>treinamentos e onboarding</strong>, use o espelho como material obrigatório
-      </div>
-    </div>
-
-  </div>
-  <div class="spot-footer">As demais edições do SPOT estão disponíveis neste portal &nbsp;|&nbsp; SPOT SAGPRO</div>
-</div>
-</div>
-
-
-<!-- ════════════════════════════════════════════
-     SPOT 006
-     ════════════════════════════════════════════ -->
-<div id="s006" class="section">
-<div class="spot-page">
-  <div class="spot-topbar">
-    <div>
-      <div class="spot-brand"><span>SPOT</span> 006</div>
-      <div class="spot-number-title">
-        <div class="spot-edition">6ª Edição — Dezembro 2025</div>
-        <div class="spot-main-title">Painel Espelho</div>
-        <div class="spot-main-sub">Construindo boas práticas de preenchimento dos metadados</div>
-      </div>
-    </div>
-  </div>
-
-  <div class="spot-section-label">Painel interativo e colaborativo — quem · o que · quando · boas práticas</div>
-
-  <div class="spot-content three-col">
-
-    <!-- col 1: O que é + estrutura -->
-    <div>
-      <div class="col-title">O que é o Painel Espelho?</div>
-      <div class="flow-box cyan-border">
-        Painel <strong>interativo e colaborativo</strong> que reúne em um só lugar:<br>
-        <span style="color:var(--cyan2)">quem preenche · o que preencher · quando preencher · boas práticas</span>
-      </div>
-
-      <div class="col-title" style="margin-top:14px">Das planilhas ao painel</div>
-      <div class="flow-box">
-        Os espelhos em planilha mostram <strong>quem é responsável</strong>. O Painel Espelho vai além:<br>
-        <span style="color:var(--gray); font-size:11.5px">atualizações contínuas · rotinas reais das áreas · consulta rápida por tipo, aba ou campo</span>
-      </div>
-
-      <div class="col-title" style="margin-top:14px">O que você encontra</div>
-      <div class="flow-box">
-        <span class="step-num">CONTEÚDO</span>
-        Campos por <strong>tipo finalístico</strong> · unidade responsável · <strong>quando preencher</strong> · boas práticas consolidadas
-      </div>
-    </div>
-
-    <!-- col 2: Vivo e colaborativo + por que importa -->
-    <div>
-      <div class="col-title">Vivo e Colaborativo</div>
-      <div class="flow-box cyan-border">
-        As áreas podem contribuir com <strong>boas práticas</strong>, rotinas de preenchimento e ajustes baseados na prática. As sugestões são avaliadas pela <strong>CGP</strong>, com apoio da SAGPRO.
-      </div>
-
-      <div class="col-title" style="margin-top:14px">Por que isso importa</div>
-      <div class="flow-box">
-        <span style="font-size:15px; font-weight:700; color:var(--cyan)">Menos retrabalho.</span><br>
-        <span style="font-size:15px; font-weight:700; color:var(--cyan)">Menos divergência.</span><br>
-        <span style="font-size:15px; font-weight:700; color:var(--white)">Mais qualidade nos dados e nos painéis.</span>
-      </div>
-
-      <div class="example-box" style="margin-top:10px">
-        <strong>Exemplo:</strong> Campo TCC — Votos. Unidade: DIAP. 1º Preenchimento: incluído à Certidão de Julgamento. Boas práticas: preencher com o Voto do Relator, que supre a falta do campo Distribuição nos metadados de TCC e permite contabilizar o processo.
-      </div>
-    </div>
-
-    <!-- col 3: Ações -->
-    <div>
-      <div class="col-title">Ações recomendadas</div>
-      <div class="flow-box">
-        <span class="step-num">01</span>
-        Consulte o painel <strong>antes de iniciar</strong> o preenchimento
-      </div>
-      <div class="flow-box">
-        <span class="step-num">02</span>
-        Use-o como <strong>primeira fonte de consulta</strong>
-      </div>
-      <div class="flow-box">
-        <span class="step-num">03</span>
-        Verifique o campo <strong>"Quando preencher"</strong> antes de avançar etapas
-      </div>
-      <div class="flow-box">
-        <span class="step-num">04</span>
-        Utilize-o para <strong>revisar processos antigos</strong> (legado)
-      </div>
-      <div class="flow-box">
-        <span class="step-num">05</span>
-        Adote-o em <strong>treinamentos e onboarding</strong>
-      </div>
-      <div class="flow-box">
-        <span class="step-num">06</span>
-        Ao identificar rotina consolidada, <strong>contribua com o painel</strong>
-      </div>
-      <div class="flow-box cyan-border">
-        <span class="step-num">07</span>
-        Em caso de dúvida: <strong>SAGPRO ou CGP</strong>
-      </div>
-    </div>
-
-  </div>
-  <div class="spot-footer">As demais edições do SPOT estão disponíveis neste portal &nbsp;|&nbsp; SPOT SAGPRO</div>
 </div>
 </div>
 
@@ -1584,7 +1463,7 @@
         <thead>
           <tr>
             <th style="width:28px">Ed.</th>
-            <th style="width:140px">Título / Data</th>
+            <th style="width:155px">Título / Data</th>
             <th>Tema central</th>
             <th>Problema de preenchimento</th>
           </tr>
@@ -1592,67 +1471,67 @@
         <tbody>
           <tr>
             <td>1</td>
-            <td>Como uma pequena inconsistência impacta os painéis<br><span style="color:var(--cyan); font-size:9px">11/07/2025</span></td>
+            <td>Como uma pequena inconsistência impacta os painéis<br><span style="color:var(--cyan); font-size:10px">11/07/2025</span></td>
             <td>Metadados de AC — Data da Decisão da SG</td>
             <td>Campo não preenchido, data incompleta/incorreta ou data de outro evento</td>
           </tr>
           <tr>
             <td>2</td>
-            <td>Metadados de conduta. Mas de qual conduta?<br><span style="color:var(--cyan); font-size:9px">15/08/2025</span></td>
+            <td>Metadados de conduta. Mas de qual conduta?<br><span style="color:var(--cyan); font-size:10px">15/08/2025</span></td>
             <td>Campo Conduta Geral e Coordenação da SG responsável</td>
             <td>Campo em branco, conduta divergente dos documentos, indicação provisória nunca atualizada</td>
           </tr>
           <tr>
             <td>3</td>
-            <td>Contribuição Pecuniária em TCC: de qual Parte?<br><span style="color:var(--cyan); font-size:9px">19/09/2025</span></td>
+            <td>Contribuição Pecuniária em TCC: de qual Parte?<br><span style="color:var(--cyan); font-size:10px">19/09/2025</span></td>
             <td>Valores de contribuição e vinculação às Partes em TCC</td>
             <td>Falta de cadastro, omissão do valor, valores diferentes, adesões posteriores não registradas</td>
           </tr>
           <tr>
             <td>4</td>
-            <td>O registro dos votos do Tribunal<br><span style="color:var(--cyan); font-size:9px">23/10/2025</span></td>
+            <td>O registro dos votos do Tribunal<br><span style="color:var(--cyan); font-size:10px">23/10/2025</span></td>
             <td>Registro de votos em AC, Conduta, TCC, APAC e Consulta</td>
             <td>Votos não registrados (80% dos TCC julgados em 2025 sem voto), Prolator não preenchido</td>
           </tr>
           <tr>
             <td>5</td>
-            <td>Espelhos de preenchimento<br><span style="color:var(--cyan); font-size:9px">26/11/2025</span></td>
+            <td>Espelhos de preenchimento<br><span style="color:var(--cyan); font-size:10px">26/11/2025</span></td>
             <td>Lançamento dos Espelhos de Metadados por tipo finalístico</td>
             <td>Divergência entre unidades sobre responsabilidades de preenchimento</td>
           </tr>
           <tr>
             <td>6</td>
-            <td>Painel Espelho<br><span style="color:var(--cyan); font-size:9px">22/12/2025</span></td>
+            <td>Painel Espelho<br><span style="color:var(--cyan); font-size:10px">22/12/2025</span></td>
             <td>Lançamento do Painel Espelho (o quê, quem, quando e como preencher)</td>
             <td>Ausência de padronização sobre quando e como preencher os metadados</td>
           </tr>
           <tr>
             <td>7</td>
-            <td>Quando o preenchimento exige análise<br><span style="color:var(--cyan); font-size:9px">21/01/2026</span></td>
+            <td>Quando o preenchimento exige análise<br><span style="color:var(--cyan); font-size:10px">21/01/2026</span></td>
             <td>Preenchimento analítico vs. mecânico — fases e histórico processual</td>
             <td>Registro apressado sem identificar a fase real do processo</td>
           </tr>
           <tr>
             <td>8</td>
-            <td>Documento restrito em processo público<br><span style="color:var(--cyan); font-size:9px">23/02/2026</span></td>
+            <td>Documento restrito em processo público<br><span style="color:var(--cyan); font-size:10px">23/02/2026</span></td>
             <td>Nível de acesso e visibilidade externa dos processos</td>
             <td>Documento restrito inserido em processo público sem avaliar o impacto na visibilidade</td>
           </tr>
           <tr>
             <td>9</td>
-            <td>Recursos: capítulo decisivo da história processual<br><span style="color:var(--cyan); font-size:9px">18/03/2026</span></td>
+            <td>Recursos: capítulo decisivo da história processual<br><span style="color:var(--cyan); font-size:10px">18/03/2026</span></td>
             <td>Fluxo de "Houve recurso?", julgamento e decisão final</td>
             <td>Status desatualizado, recurso lançado antes do julgamento, decisão da SG não atualizada quando recorrida</td>
           </tr>
           <tr>
             <td>10</td>
-            <td>O preenchimento dos metadados pelos Gabinetes<br><span style="color:var(--cyan); font-size:9px">29/04/2026</span></td>
+            <td>O preenchimento dos metadados pelos Gabinetes<br><span style="color:var(--cyan); font-size:10px">29/04/2026</span></td>
             <td>Guia de responsabilidades dos Gabinetes — Ofício Circular 126/2025</td>
             <td>Lacunas em metadados de competência dos Gabinetes, divergência entre voto e dados no SEI</td>
           </tr>
           <tr>
             <td>11</td>
-            <td>Adesão a Requerimentos de TCC<br><span style="color:var(--cyan); font-size:9px">01/06/2026</span></td>
+            <td>Adesão a Requerimentos de TCC<br><span style="color:var(--cyan); font-size:10px">01/06/2026</span></td>
             <td>Registro coordenado de adesão a TCC em três níveis de metadados</td>
             <td>Partes não aparecem como compromissárias, valores incompletos, TCCs subdimensionados</td>
           </tr>
@@ -1665,59 +1544,53 @@
 
   <div class="spot-content three-col">
 
-    <!-- col 1: 5 temas -->
+    <!-- col 1: 5 temas (cada um é um assunto distinto — mantidos separados) -->
     <div>
       <div class="col-title">Padrões que se repetem</div>
       <div class="flow-box cyan-border">
         <span class="step-num">1</span>
         <strong>Uma pequena inconsistência pode gerar uma grande distorção</strong><br>
-        <span style="font-size:11px; color:var(--gray)">Data errada, campo em branco ou valor omitido — o efeito sistêmico é sempre maior que o erro aparente (SPOTs 1, 3, 4, 11).</span>
+        <span style="font-size:12px; color:var(--gray)">Data errada, campo em branco ou valor omitido — o efeito sistêmico é sempre maior que o erro aparente (SPOTs 1, 3, 4, 11).</span>
       </div>
       <div class="flow-box">
         <span class="step-num">2</span>
         <strong>Metadados contam a história do processo</strong><br>
-        <span style="font-size:11px; color:var(--gray)">Cada campo é um capítulo. Apareceu explicitamente no SPOT 9 e no SPOT 7 — orienta praticamente todas as edições.</span>
+        <span style="font-size:12px; color:var(--gray)">Cada campo é um capítulo. Apareceu explicitamente no SPOT 9 e no SPOT 7 — orienta praticamente todas as edições.</span>
       </div>
       <div class="flow-box">
         <span class="step-num">3</span>
         <strong>Preencher nem sempre é mecânico</strong><br>
-        <span style="font-size:11px; color:var(--gray)">Há preenchimentos que exigem leitura, análise e compreensão do histórico processual (SPOTs 7, 8, 9).</span>
+        <span style="font-size:12px; color:var(--gray)">Há preenchimentos que exigem leitura, análise e compreensão do histórico processual (SPOTs 7, 8, 9).</span>
       </div>
       <div class="flow-box">
         <span class="step-num">4</span>
         <strong>Quem preenche cada campo precisa estar definido</strong><br>
-        <span style="font-size:11px; color:var(--gray)">Espelhos, Painel Espelho e Guia dos Gabinetes consolidaram a tríade: o que, quem, quando (SPOTs 5, 6, 10).</span>
+        <span style="font-size:12px; color:var(--gray)">Espelhos, Painel Espelho e Guia dos Gabinetes consolidaram a tríade: o que, quem, quando (SPOTs 5, 6, 10).</span>
       </div>
       <div class="flow-box">
         <span class="step-num">5</span>
         <strong>Processos com mais de uma "ponta" pedem coordenação</strong><br>
-        <span style="font-size:11px; color:var(--gray)">Adesão a TCC, conduta relacionada, vínculos entre processos — a consistência exige esforço entre unidades (SPOTs 2, 11).</span>
+        <span style="font-size:12px; color:var(--gray)">Adesão a TCC, conduta relacionada, vínculos entre processos — a consistência exige esforço entre unidades (SPOTs 2, 11).</span>
       </div>
     </div>
 
     <!-- col 2: O que isso revela -->
     <div>
       <div class="col-title">O que isso revela</div>
-      <div style="font-size:12px; color:var(--gray); margin-bottom:12px; line-height:1.5">
-        As ocorrências mais recorrentes ao longo do ano podem ser agrupadas em cinco categorias:
+      <div style="font-size:13px; color:var(--gray); margin-bottom:10px; line-height:1.5">
+        As ocorrências mais recorrentes ao longo do ano agrupam-se em cinco categorias:
       </div>
       <div class="flow-box">
-        <span class="tag red">1</span> <strong>Campos não preenchidos ou incompletos</strong> — a falha mais simples e a mais recorrente em quase todas as edições
-      </div>
-      <div class="flow-box">
-        <span class="tag orange">2</span> <strong>Informação desatualizada ou provisória</strong> que nunca foi revisada — conduta geral, status de recurso, vínculos entre processos
-      </div>
-      <div class="flow-box">
-        <span class="tag orange">3</span> <strong>Preenchimento sem análise do contexto processual</strong> — registros automáticos em situações que exigiam leitura e compreensão
-      </div>
-      <div class="flow-box">
-        <span class="tag">4</span> <strong>Dúvidas sobre responsabilidade de preenchimento</strong> — motivo direto da criação dos Espelhos e do Painel Espelho
-      </div>
-      <div class="flow-box">
-        <span class="tag">5</span> <strong>Falta de coordenação entre processos relacionados</strong> — em TCC, adesões e vínculos com processos de conduta
+        <ul class="in-box-list">
+          <li><span class="tag red">1</span> <strong>Campos não preenchidos ou incompletos</strong> — a falha mais simples e a mais recorrente em quase todas as edições</li>
+          <li><span class="tag orange">2</span> <strong>Informação desatualizada ou provisória</strong> que nunca foi revisada — conduta geral, status de recurso, vínculos entre processos</li>
+          <li><span class="tag orange">3</span> <strong>Preenchimento sem análise do contexto processual</strong> — registros automáticos em situações que exigiam leitura e compreensão</li>
+          <li><span class="tag">4</span> <strong>Dúvidas sobre responsabilidade de preenchimento</strong> — motivo direto da criação dos Espelhos e do Painel Espelho</li>
+          <li><span class="tag">5</span> <strong>Falta de coordenação entre processos relacionados</strong> — em TCC, adesões e vínculos com processos de conduta</li>
+        </ul>
       </div>
 
-      <div class="quote-box" style="margin-top:14px">
+      <div class="quote-box" style="margin-top:12px">
         "Preencher metadados é compreender o processo e narrar sua história de forma fidedigna, não apenas registrar informações."
         <cite>— SPOT 7</cite>
       </div>
@@ -1729,8 +1602,8 @@
       <div class="flow-box cyan-border">
         <span class="step-num">REPOSITÓRIO ÚNICO</span>
         Todas as edições reunidas em:<br>
-        <a href="https://cgp-sagpro.github.io/spot/" target="_blank" style="color:var(--cyan); font-size:11px; word-break:break-all">cgp-sagpro.github.io/spot</a>
-        <p style="font-size:11px; color:var(--gray); margin-top:4px">Cards organizados por edição — consulta rápida, sem precisar buscar e-mails ou publicações na intranet.</p>
+        <a href="https://cgp-sagpro.github.io/spot/" target="_blank" style="color:var(--cyan); font-size:12px; word-break:break-all">cgp-sagpro.github.io/spot</a>
+        <p style="font-size:12px; color:var(--gray); margin-top:4px">Cards organizados por edição — consulta rápida, sem precisar buscar e-mails ou publicações na intranet.</p>
       </div>
       <div class="flow-box" style="margin-top:4px">
         <span class="step-num">FICHAS CATALOGRÁFICAS</span>
@@ -1739,19 +1612,13 @@
 
       <div class="col-title" style="margin-top:16px">Ações recomendadas</div>
       <div class="flow-box">
-        <span class="step-num">01</span> Revisite os <strong>Espelhos e o Painel Espelho</strong> (SPOTs 5 e 6) para dúvidas de responsabilidade
-      </div>
-      <div class="flow-box">
-        <span class="step-num">02</span> Salve o <strong>repositório como favorito</strong> para consulta rápida
-      </div>
-      <div class="flow-box">
-        <span class="step-num">03</span> Ao elaborar POPs e manuais, <strong>cite as edições do SPOT</strong> pertinentes com a ficha catalográfica
-      </div>
-      <div class="flow-box">
-        <span class="step-num">04</span> Use esta <strong>retrospectiva no onboarding</strong> ao lado do Guia dos Gabinetes (SPOT 10)
+        <div class="step-row"><span class="step-num">01</span> Revisite os <strong>Espelhos e o Painel Espelho</strong> (SPOTs 5 e 6) para dúvidas de responsabilidade</div>
+        <div class="step-row"><span class="step-num">02</span> Salve o <strong>repositório como favorito</strong> para consulta rápida</div>
+        <div class="step-row"><span class="step-num">03</span> Ao elaborar POPs e manuais, <strong>cite as edições do SPOT</strong> pertinentes com a ficha catalográfica</div>
+        <div class="step-row"><span class="step-num">04</span> Use esta <strong>retrospectiva no onboarding</strong> ao lado do Guia dos Gabinetes (SPOT 10)</div>
       </div>
       <div class="flow-box cyan-border">
-        <span class="step-num">05</span> Dúvidas de preenchimento: <strong>sagpro.cgp@cade.gov.br</strong>
+        Dúvidas de preenchimento: <strong>sagpro.cgp@cade.gov.br</strong>
       </div>
     </div>
 
@@ -1815,40 +1682,31 @@
     document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
     const btns = document.querySelectorAll('.nav-btn');
     if (navMap[id] !== undefined) btns[navMap[id]].classList.add('active');
-
-    /* Injeta barra de ações nos slides (não no repositório) */
     if (id !== 'repo') injectActions(id);
     window.scrollTo(0,0);
   }
 
   function injectActions(id) {
     const page = document.querySelector(`#${id} .spot-page`);
-    if (!page || page.querySelector('.spot-actions')) return; /* já injetado */
-
+    if (!page || page.querySelector('.spot-actions')) return;
     const footer = page.querySelector('.spot-footer');
     const bar = document.createElement('div');
     bar.className = 'spot-actions';
-
-    /* Botão ficha */
     const hasFicha = !!fichas[id];
     const fichaBtn = document.createElement('button');
     fichaBtn.className = 'action-btn' + (hasFicha ? '' : ' disabled');
     fichaBtn.innerHTML = '📋 Para citar';
     if (hasFicha) fichaBtn.onclick = () => openFicha(id);
     bar.appendChild(fichaBtn);
-
-    /* Botão texto completo */
     const pdf = pdfs[id];
     const pdfBtn = document.createElement('a');
     pdfBtn.className = 'action-btn' + (pdf ? '' : ' disabled');
     pdfBtn.innerHTML = '📄 Texto completo';
     if (pdf) { pdfBtn.href = pdf; pdfBtn.target = '_blank'; }
     bar.appendChild(pdfBtn);
-
     page.insertBefore(bar, footer);
   }
 
-  /* ── MODAL ── */
   function openFicha(id) {
     const f = fichas[id];
     if (!f) return;
@@ -1859,9 +1717,8 @@
   }
 
   function closeFicha(e) {
-    if (!e || e.target === document.getElementById('fichaModal')) {
+    if (!e || e.target === document.getElementById('fichaModal'))
       document.getElementById('fichaModal').classList.remove('open');
-    }
   }
 
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeFicha(); });
